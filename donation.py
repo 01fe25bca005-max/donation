@@ -1,10 +1,9 @@
-def check_eligibility(age , weight) :
-    if age>=18 and age<=65 and weight>=50 :
-        print("eligible")
-    else:
-        print("not eligible")
-age=int(input("enter the age:"))
-weight=float(input("enter the weight:"))
-result = check_eligibility(age,weight)
+def donor_eligible(age, weight):
+    return 18 <= age <= 65 and weight >= 50
 
-print("eligibility:",result)
+
+if __name__ == "__main__":
+    age = int(input("Enter age: "))
+    weight = float(input("Enter weight in kg: "))
+    print("Eligible for blood donation:", "Yes"
+           if donor_eligible(age, weight) else "No")
